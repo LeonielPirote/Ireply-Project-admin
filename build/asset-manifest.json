@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.43924f75.css",
+    "main.js": "/static/js/main.61c8926f.js",
+    "static/js/453.c99024a2.chunk.js": "/static/js/453.c99024a2.chunk.js",
+    "static/media/ireply-logo.png": "/static/media/ireply-logo.5cd11d6f22a7a08e4763.png",
+    "index.html": "/index.html",
+    "main.43924f75.css.map": "/static/css/main.43924f75.css.map",
+    "main.61c8926f.js.map": "/static/js/main.61c8926f.js.map",
+    "453.c99024a2.chunk.js.map": "/static/js/453.c99024a2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.43924f75.css",
+    "static/js/main.61c8926f.js"
+  ]
+}
